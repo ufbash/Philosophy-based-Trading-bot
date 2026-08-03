@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Crypto Trading Bot Dashboard",
+  "description": "A dashboard to configure and monitor an AI-powered crypto trading bot that uses Gemini to interpret trading signals based on a user-defined trading philosophy and risk management rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
